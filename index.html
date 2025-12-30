@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaaS Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #2563eb;
+    }
+
+    .nav-links a {
+      margin-left: 24px;
+      text-decoration: none;
+      color: #475569;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: #2563eb;
+    }
+
+    .hero {
+      padding: 100px 10%;
+      text-align: center;
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto 30px;
+      color: #e0e7ff;
+    }
+
+    .hero button {
+      padding: 14px 32px;
+      border: none;
+      border-radius: 8px;
+      background: #ffffff;
+      color: #2563eb;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .features {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 2.2rem;
+      margin-bottom: 50px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    .feature-card h3 {
+      margin-bottom: 10px;
+      color: #2563eb;
+    }
+
+    .pricing {
+      padding: 80px 10%;
+      background: #f1f5f9;
+      text-align: center;
+    }
+
+    .pricing h2 {
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .price-card {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    .price {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin: 20px 0;
+      color: #2563eb;
+    }
+
+    .price-card button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: white;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    footer {
+      padding: 30px;
+      text-align: center;
+      background: #0f172a;
+      color: #cbd5f5;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">SaaS_Home</div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#">Login</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Grow Your Business with SaaS_Home</h1>
+    <p>All-in-one platform to manage, scale, and optimize your business operations effortlessly.</p>
+    <button>Get Started Free</button>
+  </section>
+
+  <section class="features" id="features">
+    <h2>Powerful Features</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>Analytics</h3>
+        <p>Track performance with real-time insights and reports.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Automation</h3>
+        <p>Save time by automating repetitive tasks.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Security</h3>
+        <p>Enterprise-grade security to protect your data.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing" id="pricing">
+    <h2>Simple Pricing</h2>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Starter</h3>
+        <div class="price">₹9</div>
+        <p>Perfect for individuals</p>
+        <button>Choose Plan</button>
+      </div>
+      <div class="price-card">
+        <h3>Pro</h3>
+        <div class="price">₹29</div>
+        <p>Best for growing teams</p>
+        <button>Choose Plan</button>
+      </div>
+      <div class="price-card">
+        <h3>Enterprise</h3>
+        <div class="price">₹99</div>
+        <p>Advanced business needs</p>
+        <button>Contact Us</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 SaaS_Home. All rights reserved.
+  </footer>
+
+</body>
+</html>
